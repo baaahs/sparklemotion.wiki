@@ -7,4 +7,4 @@ This project is big in that it's a hardware and software architecture that goes 
 TODO: Add a diagram here of the whole system
 
 Elements you might be interested in:
-* [Brain Boards](./Brain-Boards)
+* [Brain Boards](Brain-Boards)
